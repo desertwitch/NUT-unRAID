@@ -1,4 +1,5 @@
-
+> [!CAUTION]  
+> This software package is considered **EOL** and **no longer supported**.
 
 > [!WARNING]
 > #### Plugin Advisory: End of Support on 30.11.2026
